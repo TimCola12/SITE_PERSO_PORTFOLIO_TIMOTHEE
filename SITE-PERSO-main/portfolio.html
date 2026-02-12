@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio – Timothée LLORET</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green-dark: #00ff9c;
+      --green-bg: #02110a;
+      --blue-dark: #0a1a2f;
+      --black-bg: #010409;
+      --text-main: #d1ffe9;
+      --text-muted: #6faea0;
+      --card-bg: rgba(10, 40, 30, 0.65);
+      --border-glow: rgba(0, 255, 156, 0.35);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'JetBrains Mono', monospace;
+      background: radial-gradient(circle at top, var(--blue-dark), var(--black-bg));
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(180deg, rgba(0,255,156,0.05), transparent); }
+    header h1 { font-size: clamp(2.5rem, 5vw, 4rem); color: var(--green-dark); text-shadow: 0 0 25px var(--border-glow); }
+    header p { max-width: 700px; margin-top: 1rem; color: var(--text-muted); }
+
+    .nav_web_perso { position: sticky; top: 0; display: flex; z-index: 10; justify-content: center; text-align: center; }
+    nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px); background: rgba(1, 8, 6, 0.85); border-bottom: 2px solid var(--border-glow); justify-content: center; gap: 40px; padding: 20px; }
+    nav ul { display: flex; justify-content: center; gap: 2rem; list-style: none; padding: 1rem; }
+    nav a { text-decoration: none; text-align: center; color: var(--text-main); font-weight: 500; position: relative; }
+    nav a::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 2px; background: var(--green-dark); transition: width 0.3s ease; }
+    nav a:hover::after { width: 100%; }
+
+    a { color: var(--text-main); }
+
+    section { padding: 6rem 10%; }
+    section h2 { font-size: 2.2rem; margin-bottom: 2rem; color: var(--green-dark); }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .card { background: var(--card-bg); border: 1px solid var(--border-glow); border-radius: 16px; padding: 2rem; box-shadow: 0 0 25px rgba(0,0,0,0.4); transition: transform 0.4s ease, box-shadow 0.4s ease; }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 0 40px var(--border-glow); }
+    .card h3 { margin-bottom: 0.8rem; color: #9fffe0; }
+    .card p { color: var(--text-muted); font-size: 0.95rem; }
+
+    footer { padding: 3rem; text-align: center; border-top: 1px solid var(--border-glow); color: var(--text-muted); }
+
+    #dev { background: linear-gradient(180deg, rgba(0,255,156,0.06), transparent); }
+    #entrepreneur { background: linear-gradient(180deg, rgba(0,100,255,0.05), transparent); }
+    #communication { background: linear-gradient(180deg, rgba(0,255,200,0.04), transparent); }
+
+    @media (max-width: 768px) { section { padding: 4rem 6%; } }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation principale -->
+  <nav class="nav_web_perso">
+    <a href="index.html">Accueil</a>
+    <a href="presentation.html">Présentation</a>
+    <a href="loisir.html">Loisirs</a>
+    <a href="parcours.html">Parcours</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="mailto:timlltjob12@gmail.com">Contactez-moi</a>
+    <a href="https://www.linkedin.com/in/timothee-lloret" target="_blank" rel="noopener noreferrer">
+      <img src="linkedinlogo.png" alt="LinkedIn" height="30">
+    </a>
+    <a href="https://drive.google.com/file/d/1CbFsKYCLqP0bOSVhS70i56P_FvJg3MZ3/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      CV
+    </a>
+  </nav>
+
+  <section id="back"></section>
+
+  <header class="header_nav">
+    <h1>Timothée LLORET - Portfolio</h1>
+    <p>
+      Développeur web et application mobile<br>
+      Bienvenue dans mon portfolio !
+    </p>
+    <p>[Image de moi en forme de bannière]</p>
+  </header>
+
+  <!-- Navigation interne -->
+  <nav>
+    <ul>
+      <li><a href="#back">Retour à l'accueil</a></li>
+      <li><a href="#dev">Développement</a></li>
+      <li><a href="#entrepreneur">Entrepreneuriat</a></li>
+      <li><a href="#communication">Communication</a></li>
+    </ul>
+  </nav>
+
+  <!-- SECTION DEVELOPPEMENT -->
+  <section id="dev">
+    <h2>Développement</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Web personnel</h3>
+        <p>
+          Codé en HTML, CSS et JavaScript, j'ai mis en place un site vitrine pour me présenter dans une ambiance Matrix.
+          <br><br>
+          <a href="https://github.com/TimCola12/portfolio_web" target="_blank" rel="noopener noreferrer">
+            Lien GitHub du projet
+          </a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>Application C#</h3>
+        <p>
+          Utilisation du C# en programmation orientée objet pour un jeu du pendu.
+          <br><br>
+          <a href="https://github.com/TimCola12/JeuPendu" target="_blank" rel="noopener noreferrer">
+            Lien GitHub du projet
+          </a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>Site responsive avec corrections RGPD</h3>
+        <p>Mise en conformité RGPD, déploiement et référencement dans le cadre du BTS SIO.</p>
+      </div>
+      <div class="card">
+        <h3>Site e-commerce WordPress</h3>
+        <p>
+          Création d'un site e-commerce sous WordPress durant le BTS.
+          <br><br>
+          <a href="https://github.com/TimCola12/E-commerce_site_WORDPRESS" target="_blank" rel="noopener noreferrer">
+            Lien GitHub du projet
+          </a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>Application Java 2D – UrbanMarginal</h3>
+        <p>
+          Jeu vidéo 2D en Java (POO, MVC, Client/Serveur, sockets) développé sous Eclipse.
+          <br><br>
+          <a href="https://github.com/TimCola12/UrbanMarginal" target="_blank" rel="noopener noreferrer">
+            Lien GitHub du projet
+          </a>
+        </p>
+        
+      </div>
+      <div class="card">
+        <h3>Plugin minecraft</h3>
+        <p>De août à septembre, j'ai réalisé un plugin minecraft en java dans le cadre d'un serveur minecraft role-play, avec ça j'ai aussi développé des bots discord qui interagissent avec une base de données sur PhPmyAdmin pour mettre des aptitudes d'un personnages.</p>
+      </div>
+      <div class="card">
+        <h3>Projet site web statique de jeux de raquettes</h3>
+        <p>Lors de ma première année de BUT, j'ai appris à coder et à créer une page en HTML (HyperText Markup Language) et CSS (Cascading Style Sheets), permettant ainsi d'établir les bases d'une page web statique.  
+        <br><br> 
+        <a href ="https://github.com/TimLLORET/Preuve_site_et_code/blob/main/Site%20web%20jeux%20de%20raquettes">Lien du site web</a><img src="site_web_raquette.png" width="250" height="180" alt=""></p>
+        </div>
+        <div class="card">
+            <h3>Projet distributeur de croquette en Terminale STI2D</h3>
+            <p>En terminale, j'ai appris à concevoir un circuit électronique reliant une puce RFID (représentant le badge porté par l'animal dans le projet de lycée que j'ai réalisé), une carte Arduino que j'ai codé en C++ avec l'IDE de Arduino, et une carte Bluetooth permettant la connexion avec le téléphone, facilitant ainsi la communication avec le programme.    
+            <br><br>
+            <a href="https://drive.google.com/file/d/1BmKsklu7ZPyfDBG9Al2ta0knHuJmFYV4/view?usp=sharing">Lien du projet Terminale</a></p>
+        
+        </div>
+        <div class="card">
+            <h3>Robot sauveteur projet de Première STI2D</h3>
+            <p>Au lycée, j'ai programmé en C++ (Arduino) pour  différents projets tels que le robot sauveteur. Celui-ci permettait, grâce à une carte Arduino, de contrôler les mouvements du robot ainsi que les roues équipées de moteurs. Il était également équipé d'un capteur permettant de détecter des obstacles ou toute autre perturbation
+              <br><br> 
+              <img src="robot_sauveteur.png" width="250" height="180" alt=""/></p>
+        </div>
+    </div>
+  </section>
+
+  <!-- SECTION ENTREPRENEURIAT -->
+  <section id="entrepreneur">
+    <h2>Entrepreneuriat</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Formation Entrepr'est du Var</h3>
+        <p>Formation de 6 mois sur l'auto-entrepreneuriat (juridique, marketing, économie).</p>
+      </div>
+      <div class="card">
+        <h3>Gestion de projet – Thales Alenia Space</h3>
+        <p>Gestion de projets SAE en BUT avec mise en place de bonnes pratiques.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION COMMUNICATION -->
+  <section id="communication">
+    <h2>Communication</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Radio Mosaïque FM</h3>
+        <p>
+          Podcast sur la neuro-atypie.
+          <br><br>
+          <a href="https://hearthis.at/mosaique-fm-zw/04-parolesdejeunes-021225-lesneuroatypiques/" target="_blank" rel="noopener noreferrer">
+            Écouter le replay
+          </a>
+        </p>
+        <iframe
+          title="Podcast Mosaïque FM"
+          width="100"
+          height="150"
+          src="https://app.hearthis.at/embed/13414526/transparent_black/?autoplay=0"
+          style="border:0; border-radius:10px;"
+          allow="autoplay">
+        </iframe>
+      </div>
+
+      <div class="card">
+        <h3>Sensibilisation de formation</h3>
+        <p>Un projet personnel que j'ai organisé, je devais présenter la formation du BUT réseaux et télécommunications aux lycéens du lycée Albert Camus pour vendre la formation.</p>
+      </div>
+
+      <div class="card">
+        <h3>Interviews d'un professionnel</h3>
+        <p>
+          Lors de ma première année en BUT, j'ai organisé une interview d'un professionnel en cybersécurité dans l'entreprise Schneider Electric de Carros.
+          <br><br>
+          <a href="https://drive.google.com/file/d/1_di6CFzMYkiKG_4fSZwVqpfgtluvl2Zm/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+            Lien de l'enregistrement
+          </a>
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Sensibilisations aux jeunes</h3>
+        <p>
+          Sensibilisation des étudiants sur la e-réputation et le cyber-harcèlement dans le cadre du BUT Réseaux et Télécommunications.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>All rights reserved &#169; 2026 Portfolio Timothée LLORET.</p>
+  </footer>
+
+</body>
+</html>

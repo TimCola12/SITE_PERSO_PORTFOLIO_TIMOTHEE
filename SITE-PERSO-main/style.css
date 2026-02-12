@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Share Tech Mono', monospace;
+    background: #05070c;
+    color: #d6fff2;
+    overflow-x: hidden;
+}
+
+/* ===== MATRIX ===== */
+#matrix {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+}
+
+/* ===== SCANLINES ===== */
+.scanlines {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(255,255,255,0.02) 0px,
+        rgba(0,0,0,0.02) 2px,
+        transparent 4px
+    );
+    z-index: 5;
+}
+
+/* ===== HEADER ===== */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid #00ff9c;
+}
+
+a { 
+    color: #00b4ff;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.nav a {
+    color: #00b4ff;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #00ff9c;
+    text-shadow: 0 0 10px #00ff9c;
+}
+
+/* ===== HERO DANS MATRIX ===== */
+.hero-matrix {
+    text-align: center;
+    padding: 60px 20px 80px;
+}
+
+/* ===== GLITCH ===== */
+.glitch {
+    font-size: 3.5rem;
+    color: #00ff9c;
+    position: relative;
+    text-shadow: 0 0 20px #00ff9c;
+}
+
+/* ===== LAYOUT ===== */
+.layout {
+    display: grid;
+    grid-template-columns: 1fr minmax(320px, 900px) 1fr;
+    align-items: start;
+}
+
+/* ===== COLONNES MATRIX ===== */
+.side {
+    min-height: 100%;
+}
+
+/* ===== BLOC CENTRAL ===== */
+.content-box {
+    background: rgba(0,0,0,0.92);
+    border: 1px solid #00ff9c;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0,255,156,0.3);
+    margin-bottom: 120px;
+}
+
+
+.content-box h2 {
+    color: #00ff9c;
+    margin-bottom: 20px;
+}
+
+
+    footer {
+      background-color: black;
+      display: flex;
+      padding: 3rem;
+      justify-content: center;
+      text-align: center;
+      border-bottom: 2px solid #00ff9c;
+      color: var(--text-muted);
+    }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .side {
+        display: none;
+    }
+
+    .content-box {
+        margin: 0 20px 100px;
+    }
+
+    .glitch {
+        font-size: 2.2rem;
+    }
+}
